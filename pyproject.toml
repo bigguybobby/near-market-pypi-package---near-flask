@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "near-flask"
+version = "0.1.0"
+description = "Flask middleware and helpers for NEAR account aware applications"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "cleaner_squad"}]
+keywords = ["near", "flask", "middleware", "wallet", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Framework :: Flask",
+  "Typing :: Typed",
+  "License :: OSI Approved :: MIT License"
+]
+
+[project.optional-dependencies]
+flask = ["Flask>=2.3"]
+
+[project.urls]
+Homepage = "https://github.com/bigguybobby/near-market-pypi-package---near-flask"
+
+[tool.setuptools.packages.find]
+include = ["near_flask*"]
+
+[tool.setuptools.package-data]
+near_flask = ["py.typed"]
